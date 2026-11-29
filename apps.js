@@ -42,7 +42,7 @@ const APPS = [
     cat: "Games",
     tag: "3D first-person island survival & motor boat escape",
     ver: "1.1.0",
-    vCode: 2,
+    vCode: 10006,
     rate: "4.9",
     soon: false,
     pkg: "com.webapp.castaway3d.gbae",
